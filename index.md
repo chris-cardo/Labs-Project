@@ -1,35 +1,36 @@
 
 # Christian Cardozo
 
-### Cybersecurity Analyst | SOC Operations | Digital Forensics & Incident Response
+### Cybersecurity Analyst | SOC Operations | DFIR
 
-Welcome to my cybersecurity portfolio. I'm a cybersecurity analyst with hands-on experience in Security Operations Center (SOC) environments, endpoint security, security monitoring, and incident investigation.
+Welcome to my cybersecurity portfolio.
 
-My professional interests include digital forensics and incident response (DFIR), threat hunting, detection engineering, and endpoint investigations. I use this portfolio to document technical research, hands-on labs, and cybersecurity investigations.
+I'm a Tier 2 Cybersecurity Analyst working in an MSSP environment, with experience in security monitoring, endpoint investigations, incident response, and threat analysis.
 
----
+My interests include digital forensics and incident response (DFIR), threat hunting, detection engineering, and endpoint security.
 
 ## About Me
 
-I currently work as a Tier 2 Cybersecurity Analyst in a Managed Security Service Provider (MSSP) environment, supporting security operations across multiple client environments.
+I support security operations across multiple client environments, investigating security alerts and analyzing endpoint and identity telemetry.
 
-My experience includes investigating security alerts, analyzing endpoint and identity telemetry, conducting threat research, and supporting incident response workflows.
-
-I'm continuously developing my technical skills through hands-on labs, cybersecurity training, and practical investigations.
-
----
+I continuously develop my skills through hands-on labs, cybersecurity training, and technical investigations.
 
 ## Technical Skills
 
-- **SIEM:** Microsoft Sentinel, Rapid7 InsightIDR
-- **EDR/XDR:** Microsoft Defender XDR, Microsoft Defender for Endpoint
-- **Query & Analysis:** KQL, Windows Event Logs
-- **Vulnerability Management:** Qualys
-- **Incident Response:** Alert triage, endpoint investigation, threat analysis
-- **Digital Forensics:** Windows endpoint forensics, memory analysis, process investigation
-- **Frameworks:** MITRE ATT&CK
+**SIEM**
+- Microsoft Sentinel
+- Rapid7 InsightIDR
 
----
+**EDR / XDR**
+- Microsoft Defender XDR
+- Microsoft Defender for Endpoint
+
+**Other Technologies**
+- KQL and Windows Event Logs
+- Qualys
+- MITRE ATT&CK
+- Windows endpoint forensics
+- Memory and process analysis
 
 ## Certifications & Training
 
@@ -43,17 +44,13 @@ I'm continuously developing my technical skills through hands-on labs, cybersecu
 - eJPTv2
 - Blue Team Level 1 (BTL1)
 
----
-
 ## Investigations & Projects
 
-Hands-on cybersecurity investigations, forensic analysis, and technical research.
+Technical investigations and hands-on cybersecurity projects.
 
-*More projects coming soon.*
-
----
+More projects coming soon.
 
 ## Contact
 
-- **GitHub:** [chris-cardo](https://github.com/chris-cardo)
-- **Portfolio:** [chris-cardo.github.io](https://chris-cardo.github.io/)
+- [GitHub](https://github.com/chris-cardo)
+- [LinkedIn](https://www.linkedin.com/)
